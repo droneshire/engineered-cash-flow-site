@@ -71,7 +71,7 @@ a:hover { color: var(--accent-hover); }
 .stats dt { color: var(--muted); }
 .stats dd { font: 600 clamp(28px, 3vw, 36px)/1.1 var(--display); }
 
-/* Artwork is greyscale so the accent stands out. The main Pursor screenshot keeps its colour. */
+/* Artwork is greyscale so the accent stands out. Screenshots on the Pursor page keep their colours. */
 .shot { width: 100%; border: 1px solid var(--line); border-radius: 10px; }
 .greyscale { filter: grayscale(1) brightness(0.86) contrast(1.05); }
 
