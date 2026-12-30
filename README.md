@@ -6,4 +6,4 @@ Website for Engineered Cash Flow LLC. Plain HTML and CSS, no build step.
 - `pursor.html`: Pursor product page
 - `assets/`: styles and images
 
-Open `index.html` in a browser to preview. Pushing to `main` deploys to GitHub Pages.
+Preview with `python3 -m http.server`, then open http://localhost:8000. Pushing to `main` deploys to GitHub Pages.
